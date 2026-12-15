@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="app">
+        <a class="back" href="../index.html">← Accueil des projets</a>
+        <p class="tag">Organisation personnelle</p>
+        <h1>Ma To-Do <span>List</span></h1>
+        <p class="subtitle">Note tes tâches, avance à ton rythme.</p>
+        <form id="taskForm">
+            <label class="sr-only" for="taskInput">Nouvelle tâche</label>
+            <input id="taskInput" placeholder="Ex. Réviser JavaScript…" maxlength="150" required>
+            <button type="submit">Ajouter +</button>
+        </form>
+        <div class="toolbar">
+            <p id="remaining">0 tâche restante</p>
+            <div class="filters">
+                <button data-filter="all" class="active">Toutes</button>
+                <button data-filter="active">Actives</button>
+                <button data-filter="done">Terminées</button>
+            </div>
+        </div>
+        <ul id="taskList"></ul>
+        <button id="clearDone" class="secondary">Supprimer les tâches terminées</button>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
